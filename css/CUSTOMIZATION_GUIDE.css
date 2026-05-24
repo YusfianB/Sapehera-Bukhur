@@ -1,0 +1,188 @@
+/* ========================================
+   QUICK CUSTOMIZATION GUIDE
+   Sapehèra Bukhur Website
+   ======================================== */
+
+/* 
+   FILE INI BERISI PANDUAN CEPAT UNTUK KUSTOMISASI
+   Cukup ubah variabel CSS di bawah ini untuk mengubah tema website
+*/
+
+/* ============================================
+   1. WARNA UTAMA
+   ============================================ */
+
+:root {
+    /* Ubah warna primary green jika ingin tema berbeda */
+    --primary-green: #2E7D32;           /* Warna utama */
+    --primary-green-light: #43A047;     /* Warna hover/highlight */
+    --primary-green-lighter: #C8E6C9;   /* Background subtle */
+    --primary-green-dark: #1B5E20;      /* Warna gelap */
+    --primary-green-darkest: #0D3818;   /* Warna paling gelap */
+    
+    /* Contoh alternatif warna:
+    - Blue Theme: #1976D2, #2196F3, #BBDEFB, #0D47A1, #0A3A7F
+    - Purple Theme: #7B1FA2, #9C27B0, #E1BEE7, #4A148C, #38016D
+    - Teal Theme: #00796B, #009688, #B2DFDB, #004D40, #003D33
+    */
+}
+
+/* ============================================
+   2. TYPOGRAPHY - FONT SIZE
+   ============================================ */
+
+:root {
+    /* Untuk website dengan teks lebih besar, naikkan nilai ini */
+    --font-size-base: 1rem;      /* 16px - ukuran teks normal */
+    --font-size-lg: 1.125rem;    /* 18px - teks lebih besar */
+    --font-size-xl: 1.25rem;     /* 20px - heading kecil */
+    
+    /* Untuk hero title yang lebih besar/kecil */
+    --font-size-5xl: 3rem;       /* 48px - hero title */
+    
+    /* Font weights - bisa disesuaikan jika ingin lebih bold/light */
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+}
+
+/* ============================================
+   3. SPACING - JARAK ANTAR ELEMEN
+   ============================================ */
+
+:root {
+    /* Untuk layout lebih rapat, kurangi nilai-nilai ini */
+    /* Untuk layout lebih lapang, naikkan nilai-nilai ini */
+    --spacing-sm: 1rem;      /* 16px - jarak kecil */
+    --spacing-md: 1.5rem;    /* 24px - jarak medium */
+    --spacing-lg: 2rem;      /* 32px - jarak besar */
+    --spacing-xl: 3rem;      /* 48px - jarak extra besar */
+    --spacing-2xl: 4rem;     /* 64px - jarak section */
+}
+
+/* ============================================
+   4. BORDER RADIUS - SUDUT ROUNDED
+   ============================================ */
+
+:root {
+    /* Untuk sudut lebih tajam, kurangi nilai */
+    /* Untuk sudut lebih rounded, naikkan nilai */
+    --radius-sm: 6px;        /* Sudut kecil */
+    --radius-md: 8px;        /* Sudut medium */
+    --radius-lg: 12px;       /* Sudut besar */
+    --radius-xl: 16px;       /* Sudut extra besar */
+    --radius-2xl: 24px;      /* Sudut sangat besar */
+}
+
+/* ============================================
+   5. SHADOW - BAYANGAN ELEMEN
+   ============================================ */
+
+:root {
+    /* Untuk shadow lebih subtle, kurangi opacity */
+    /* Untuk shadow lebih jelas, naikkan opacity */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.06);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --shadow-lg: 0 10px 24px rgba(0, 0, 0, 0.10);
+}
+
+/* ============================================
+   6. TRANSITION SPEED - KECEPATAN ANIMASI
+   ============================================ */
+
+:root {
+    /* Untuk animasi lebih cepat, kurangi durasi */
+    /* Untuk animasi lebih smooth, naikkan durasi */
+    --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ============================================
+   TIPS KUSTOMISASI CEPAT
+   ============================================ */
+
+/*
+1. MENGUBAH LOGO:
+   - Replace file: assets/images/bg.jpeg
+   - Atau edit di index.html bagian <nav>
+
+2. MENGUBAH GAMBAR HERO:
+   - Edit background pattern di homepage.css
+   - Atau ganti background color di .hero
+
+3. MENGUBAH ISI TEKS:
+   - Edit langsung di index.html
+   - Cari section yang ingin diubah
+
+4. MENGUBAH PRODUK:
+   - Edit data produk di js/produk.js
+   - Array products[] berisi semua data produk
+
+5. DISABLE ANIMASI:
+   - Set display: none pada class .reveal-*
+   - Atau comment out initScrollReveal() di main.js
+
+6. MENGUBAH FOOTER:
+   - Edit bagian <footer> di index.html
+   - Style ada di global.css bagian Footer
+
+7. MENAMBAH SECTION BARU:
+   - Copy paste section yang ada di index.html
+   - Gunakan class yang sudah tersedia
+   - Tambahkan class reveal-* untuk animasi
+
+8. RESPONSIVE BREAKPOINTS:
+   - Ubah di media queries masing-masing CSS file
+   - Default: 480px, 768px, 1024px
+*/
+
+/* ============================================
+   CONTOH TEMA ALTERNATIVE
+   ============================================ */
+
+/* UNCOMMENT salah satu tema di bawah untuk mengubah tampilan */
+
+/* BLUE THEME
+:root {
+    --primary-green: #1976D2;
+    --primary-green-light: #2196F3;
+    --primary-green-lighter: #BBDEFB;
+    --primary-green-dark: #0D47A1;
+    --primary-green-darkest: #0A3A7F;
+}
+*/
+
+/* PURPLE THEME
+:root {
+    --primary-green: #7B1FA2;
+    --primary-green-light: #9C27B0;
+    --primary-green-lighter: #E1BEE7;
+    --primary-green-dark: #4A148C;
+    --primary-green-darkest: #38016D;
+}
+*/
+
+/* DARK MODE (Experimental)
+:root {
+    --bg-white: #1A1A1A;
+    --bg-light: #252525;
+    --text-primary: #FFFFFF;
+    --text-secondary: #B0B0B0;
+    --border-light: #404040;
+}
+*/
+
+/* ============================================
+   SUPPORT & HELP
+   ============================================ */
+
+/*
+Jika butuh bantuan atau ingin konsultasi lebih lanjut:
+- Baca file UPGRADE_NOTES.md untuk detail lengkap
+- Check dokumentasi CSS di setiap file
+- Gunakan browser DevTools untuk inspect element
+
+Happy Customizing! 🎨
+*/

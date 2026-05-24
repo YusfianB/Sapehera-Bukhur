@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sapehèra Bukhur Products - 4 natural aromatherapy variants from Madura">
+    <title>Products - Sapehèra Bukhur</title>
+    
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/produk.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/bg.jpeg" alt="Sapehèra Bukhur Logo">
+                <span>Sapehèra Bukhur</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produk.html" class="active">Products</a></li>
+                <li><a href="sleep-checker.html">Sleep Checker</a></li>
+                <li><a href="knowledge.html">Knowledge</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about-women-artisans.html">Artisans</a></li>
+                <li><a href="dokumentasi.html">Documentation</a></li>
+            </ul>
+            
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="product-hero">
+        <div class="container">
+            <div class="product-hero-content">
+                <span class="hero-badge">Natural & Eco-Friendly</span>
+                <h1>Discover Sapehèra Bukhur</h1>
+                <p class="hero-subtitle">Experience the authentic aromatherapy crafted from natural cow dung biomass. Four premium variants designed for your relaxation and wellbeing.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">4</div>
+                        <div class="stat-label">Premium Variants</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Natural</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">500g</div>
+                        <div class="stat-label">Per Pack</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="products-section">
+        <div class="container">
+            <div class="section-intro">
+                <h2>Our Product Collection</h2>
+                <p>Choose from our carefully curated aromatherapy variants, each offering unique benefits</p>
+            </div>
+
+            <div class="products-filter">
+                <button class="filter-btn active" data-category="all">All Products</button>
+                <button class="filter-btn" data-category="lavender">Lavender</button>
+                <button class="filter-btn" data-category="orange">Orange Leaf</button>
+                <button class="filter-btn" data-category="turmeric">Turmeric</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be rendered here by JavaScript -->
+                <div class="product-card reveal-scale reveal-delay-1">
+                    <div class="product-image">
+                        <img src="assets/images/lavender.jpeg" alt="Sapehèra Bukhur Lavender" loading="lazy">
+                        <span class="product-badge">Natural</span>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Floral</div>
+                        <h3 class="product-title">Sapehèra Bukhur Lavender</h3>
+                        <p class="product-description">Aromatherapy incense with pure lavender extract, helps relaxation and quality sleep.</p>
+                        <div class="product-features">
+                            <span class="product-feature-tag">🌿 Organic</span>
+                            <span class="product-feature-tag">♻️ Eco-Friendly</span>
+                            <span class="product-feature-tag">⏱️ 45-60 min</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="product-price-label">500 gram</span>
+                                <span class="product-price-amount">Rp 25,000</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="alert('View details for Lavender')">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale reveal-delay-2">
+                    <div class="product-image">
+                        <img src="assets/images/jeruk.jpeg" alt="Sapehèra Bukhur Orange Leaf" loading="lazy">
+                        <span class="product-badge">Natural</span>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Citrus</div>
+                        <h3 class="product-title">Sapehèra Bukhur Orange Leaf</h3>
+                        <p class="product-description">Fresh citrus aroma from orange leaf extract, uplifting mood and energizing atmosphere.</p>
+                        <div class="product-features">
+                            <span class="product-feature-tag">🌿 Organic</span>
+                            <span class="product-feature-tag">♻️ Eco-Friendly</span>
+                            <span class="product-feature-tag">⏱️ 45-60 min</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="product-price-label">500 gram</span>
+                                <span class="product-price-amount">Rp 25,000</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="alert('View details for Orange Leaf')">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal-scale reveal-delay-3">
+                    <div class="product-image">
+                        <img src="assets/images/kunyit.jpeg" alt="Sapehèra Bukhur Turmeric" loading="lazy">
+                        <span class="product-badge">Natural</span>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-category">Herbal</div>
+                        <h3 class="product-title">Sapehèra Bukhur Turmeric</h3>
+                        <p class="product-description">Warm herbal aroma with turmeric extract, known for anti-inflammatory and healing properties.</p>
+                        <div class="product-features">
+                            <span class="product-feature-tag">🌿 Organic</span>
+                            <span class="product-feature-tag">♻️ Eco-Friendly</span>
+                            <span class="product-feature-tag">⏱️ 45-60 min</span>
+                        </div>
+                        <div class="product-footer">
+                            <div class="product-price">
+                                <span class="product-price-label">500 gram</span>
+                                <span class="product-price-amount">Rp 25,000</span>
+                            </div>
+                            <div class="product-actions">
+                                <button class="btn btn-primary" onclick="alert('View details for Turmeric')">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                    </svg>
+                </div>
+                <div class="cta-text">
+                    <h2>Not Sure Which Product Suits You?</h2>
+                    <p>Try our intelligent Sleep Checker tool to get personalized aromatherapy recommendations based on your sleep patterns and preferences.</p>
+                </div>
+                <a href="sleep-checker.html" class="btn btn-primary btn-large">Try Free Sleep Checker</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Sapehèra Bukhur?</h2>
+            <div class="features-grid">
+                <div class="feature-card reveal-scale reveal-delay-1">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>100% Natural</h3>
+                    <p>Made from natural cow dung biomass and organic plant extracts</p>
+                </div>
+                <div class="feature-card reveal-scale reveal-delay-2">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Long-Lasting</h3>
+                    <p>Burns for 45-60 minutes per stick with consistent aroma</p>
+                </div>
+                <div class="feature-card reveal-scale reveal-delay-3">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                            <line x1="12" y1="22.08" x2="12" y2="12"/>
+                        </svg>
+                    </div>
+                    <h3>Eco-Friendly</h3>
+                    <p>Sustainable production supporting local Madura artisans</p>
+                </div>
+                <div class="feature-card reveal-scale reveal-delay-4">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Health Benefits</h3>
+                    <p>Promotes relaxation, better sleep, and mental wellbeing</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sapehèra Bukhur</h4>
+                    <p>Eco-Heritage Aromatherapy from Madura that empowers communities and preserves traditions.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="produk.html">Sapehèra Bukhur Lavender</a></li>
+                        <li><a href="produk.html">Sapehèra Bukhur Orange Leaf</a></li>
+                        <li><a href="produk.html">Sapehèra Bukhur Turmeric</a></li>
+                        <li><a href="produk.html">Sapehèra Bukhur Masoyi</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="knowledge.html">Knowledge Hub</a></li>
+                        <li><a href="dokumentasi.html">Documentation</a></li>
+                        <li><a href="behind-science.html">Behind Science</a></li>
+                        <li><a href="about-women-artisans.html">Our Artisans</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 sapeherabukhur@gmail.com</p>
+                    <p>📱 08xx - xxxx - xxxx</p>
+                    <p>📷 @sapehera.bukhur</p>
+                    <p>📍 Madura, East Java, Indonesia</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sapehèra Bukhur. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/produk.js"></script>
+    <script src="js/chatbot.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Filter functionality
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const productCards = document.querySelectorAll('.product-card');
+            
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const category = this.getAttribute('data-category');
+                    
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filter products by product name
+                    productCards.forEach(card => {
+                        const productTitle = card.querySelector('.product-title').textContent.toLowerCase();
+                        
+                        if (category === 'all') {
+                            card.style.display = 'flex';
+                        } else if (productTitle.includes(category.toLowerCase())) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            console.log('Products displayed: 4 items');
+        });
+    </script>
+</body>
+</html>

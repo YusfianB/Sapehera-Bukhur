@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Women Artisans - Sapehèra Bukhur</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .artisan-hero {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-light) 100%);
+            color: white;
+            padding: 6rem 0 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .artisan-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="white" opacity="0.1"/></svg>');
+            background-size: 40px 40px;
+        }
+        
+        .artisan-hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .artisan-hero h1 {
+            font-size: 3.5rem;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .artisan-hero p {
+            font-size: 1.25rem;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        
+        .mission-section {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .mission-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .mission-content h2 {
+            color: var(--primary-green);
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .mission-text {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            margin-bottom: 1.5rem;
+        }
+        
+        .mission-highlight {
+            background: var(--bg-green-subtle);
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            margin-top: 2rem;
+            border-left: 4px solid var(--primary-green);
+        }
+        
+        .mission-highlight strong {
+            color: var(--primary-green);
+        }
+        
+        .values-section {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .value-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--radius-xl);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+        
+        .value-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-8px);
+        }
+        
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--primary-green);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+        
+        .value-icon svg {
+            width: 40px;
+            height: 40px;
+            color: white;
+        }
+        
+        .value-card h3 {
+            color: var(--primary-green);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .value-card p {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+        
+        .impact-section {
+            padding: 5rem 0;
+            background: var(--bg-green-subtle);
+        }
+        
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .impact-card {
+            background: white;
+            padding: 2.5rem 1.5rem;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+        }
+        
+        .impact-number {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--primary-green);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+        
+        .impact-label {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+        
+        .process-section {
+            padding: 5rem 0;
+            background: white;
+        }
+        
+        .process-timeline {
+            max-width: 800px;
+            margin: 3rem auto 0;
+            position: relative;
+        }
+        
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--primary-green-lighter);
+            transform: translateX(-50%);
+        }
+        
+        .process-item {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            align-items: center;
+        }
+        
+        .process-item:nth-child(even) .process-content:first-child {
+            text-align: right;
+        }
+        
+        .process-marker {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 2;
+            box-shadow: 0 0 0 8px white, 0 0 0 10px var(--primary-green-lighter);
+        }
+        
+        .process-marker svg {
+            width: 30px;
+            height: 30px;
+            color: white;
+        }
+        
+        .process-content {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: var(--radius-lg);
+        }
+        
+        .process-content h3 {
+            color: var(--primary-green);
+            margin-bottom: 0.5rem;
+        }
+        
+        .process-content p {
+            color: var(--text-secondary);
+            margin: 0;
+        }
+        
+        .cta-artisan {
+            padding: 5rem 0;
+            background: linear-gradient(135deg, var(--primary-green-dark) 0%, var(--primary-green) 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-artisan h2 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .cta-artisan p {
+            font-size: 1.125rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+        }
+        
+        @media (max-width: 1024px) {
+            .values-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .impact-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .artisan-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .values-grid,
+            .impact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .process-timeline::before {
+                left: 30px;
+            }
+            
+            .process-item {
+                grid-template-columns: auto 1fr;
+            }
+            
+            .process-item .process-content:first-child {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/bg.jpeg" alt="Sapehèra Bukhur">
+                <span>Sapehèra Bukhur</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produk.html">Products</a></li>
+                <li><a href="sleep-checker.html">Sleep Checker</a></li>
+                <li><a href="knowledge.html">Knowledge</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about-women-artisans.html" class="active">Artisans</a></li>
+                <li><a href="dokumentasi.html">Documentation</a></li>
+            </ul>
+            <div class="nav-toggle"><span></span><span></span><span></span></div>
+        </nav>
+    </header>
+
+    <div class="artisan-hero">
+        <div class="container">
+            <div class="artisan-hero-content">
+                <h1>Empowering Women Artisans</h1>
+                <p>Meet the talented women from Madura who handcraft every Sapehèra Bukhur incense with dedication, skill, and love</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-content reveal-fade">
+                <h2>Our Mission: Women Empowerment Through Tradition</h2>
+                <p class="mission-text">
+                    Behind every stick of Sapehèra Bukhur lies the story of dedicated women artisans from Madura 
+                    who preserve generations-old traditions of incense making. They are not just workers but they 
+                    are our partners and the backbone of our business.
+                </p>
+                <p class="mission-text">
+                    The Sapehèra Bukhur Empowerment Program provides opportunities for women to earn steady income, 
+                    develop valuable skills, and maintain work-life balance with flexible schedules that allow 
+                    them to care for their families while building their futures.
+                </p>
+                <div class="mission-highlight">
+                    <strong>Our Commitment:</strong> Fair wages, safe working conditions, skill development training, 
+                    and creating a supportive community where every woman can thrive and grow.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary-green); font-size: 2.5rem; margin-bottom: 1rem;">Core Values</h2>
+            <p style="text-align: center; color: var(--text-secondary); font-size: 1.125rem; max-width: 700px; margin: 0 auto;">
+                The principles that guide our artisan empowerment program
+            </p>
+            <div class="values-grid">
+                <div class="value-card reveal-scale reveal-delay-1">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Fair Partnership</h3>
+                    <p>We treat artisans as equal partners, ensuring fair wages and profit-sharing that reflects their valuable contribution to our success.</p>
+                </div>
+                
+                <div class="value-card reveal-scale reveal-delay-2">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Quality Training</h3>
+                    <p>Continuous skill development programs to enhance craftsmanship, quality control, and business management capabilities.</p>
+                </div>
+                
+                <div class="value-card reveal-scale reveal-delay-3">
+                    <div class="value-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Work-Life Balance</h3>
+                    <p>Flexible schedules that respect family responsibilities, allowing women to balance work with childcare and household duties.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="impact-section">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary-green); font-size: 2.5rem; margin-bottom: 1rem;">Social Impact</h2>
+            <p style="text-align: center; color: var(--text-secondary); font-size: 1.125rem; max-width: 700px; margin: 0 auto;">
+                Measurable positive change in our artisan community
+            </p>
+            <div class="impact-grid">
+                <div class="impact-card reveal-fade reveal-delay-1">
+                    <div class="impact-number">50+</div>
+                    <div class="impact-label">Women Artisans Empowered</div>
+                </div>
+                <div class="impact-card reveal-fade reveal-delay-2">
+                    <div class="impact-number">200+</div>
+                    <div class="impact-label">Family Members Supported</div>
+                </div>
+                <div class="impact-card reveal-fade reveal-delay-3">
+                    <div class="impact-number">150+</div>
+                    <div class="impact-label">Training Sessions Provided</div>
+                </div>
+                <div class="impact-card reveal-fade reveal-delay-4">
+                    <div class="impact-number">3M+</div>
+                    <div class="impact-label">Average Monthly Income (IDR)</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-section">
+        <div class="container">
+            <h2 style="text-align: center; color: var(--primary-green); font-size: 2.5rem; margin-bottom: 1rem;">A Day in the Life</h2>
+            <p style="text-align: center; color: var(--text-secondary); font-size: 1.125rem; max-width: 700px; margin: 0 auto;">
+                Follow the daily journey of our artisans in the workshop
+            </p>
+            <div class="process-timeline">
+                <div class="process-item reveal-fade">
+                    <div class="process-content">
+                        <h3>07:00 AM - Morning Gathering</h3>
+                        <p>Artisans arrive after dropping children at school. Day begins with prayer and briefing from team leader.</p>
+                    </div>
+                    <div class="process-marker">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </div>
+                    <div class="process-content"></div>
+                </div>
+                
+                <div class="process-item reveal-fade">
+                    <div class="process-content"></div>
+                    <div class="process-marker">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div class="process-content">
+                        <h3>08:00 AM - Ingredient Mixing</h3>
+                        <p>Mixing team prepares dough with precise measurements. Each batch is checked for perfect consistency.</p>
+                    </div>
+                </div>
+                
+                <div class="process-item reveal-fade">
+                    <div class="process-content">
+                        <h3>10:00 AM - Molding Process</h3>
+                        <p>Expert hands shape 500+ incense sticks per day with perfect form and consistency.</p>
+                    </div>
+                    <div class="process-marker">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                    </div>
+                    <div class="process-content"></div>
+                </div>
+                
+                <div class="process-item reveal-fade">
+                    <div class="process-content"></div>
+                    <div class="process-marker">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <div class="process-content">
+                        <h3>12:00 PM - Lunch Break</h3>
+                        <p>Community time to share stories and enjoy free lunch provided by Sapehèra Bukhur.</p>
+                    </div>
+                </div>
+                
+                <div class="process-item reveal-fade">
+                    <div class="process-content">
+                        <h3>02:00 PM - Quality Control</h3>
+                        <p>QC team inspects every batch to ensure premium quality standards are met.</p>
+                    </div>
+                    <div class="process-marker">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <div class="process-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-artisan">
+        <div class="container">
+            <h2>Support Women Artisans with Every Purchase</h2>
+            <p>When you buy Sapehèra Bukhur, you're not just getting premium aromatherapy but you're empowering women and preserving cultural heritage</p>
+            <a href="shop.html" class="btn btn-primary btn-large" style="background: white; color: var(--primary-green);">Shop Now</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Sapehèra Bukhur</h4>
+                    <p>Eco-Heritage Aromatherapy from Madura that empowers communities and preserves traditions.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="produk.html">Sapehèra Bukhur Lavender</a></li>
+                        <li><a href="produk.html">Sapehèra Bukhur Orange Leaf</a></li>
+                        <li><a href="produk.html">Sapehèra Bukhur Turmeric</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="knowledge.html">Knowledge Hub</a></li>
+                        <li><a href="dokumentasi.html">Documentation</a></li>
+                        <li><a href="behind-science.html">Behind Science</a></li>
+                        <li><a href="about-women-artisans.html">Our Artisans</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <p>📧 sapeherabukhur@gmail.com</p>
+                    <p>📱 <a href="https://wa.me/628816395476" target="_blank" style="color: inherit; text-decoration: underline;">+62 881-6395-476</a></p>
+                    <p>📷 @sapehera.bukhur</p>
+                    <p>📍 Madura, East Java, Indonesia</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sapehèra Bukhur. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+</html>

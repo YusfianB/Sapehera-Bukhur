@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Profile - Sapehèra Bukhur">
+  <title>Your Profile • Sapehèra Bukhur</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body class="profile-page">
+  <header>
+    <nav class="container">
+      <a href="index.html" class="logo"><img src="assets/images/bg.jpeg" alt="Logo"><span>Sapehèra Bukhur</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="produk.html">Products</a></li>
+        <li><a href="sleep-checker.html">Sleep Checker</a></li>
+        <li><a href="knowledge.html">Knowledge</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about-women-artisans.html">Artisans</a></li>
+        <li><a href="dokumentasi.html">Documentation</a></li>
+        <li><a href="profile.html" class="active">Profile</a></li>
+      </ul>
+      <div class="nav-toggle"><span></span><span></span><span></span></div>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <div class="container">
+      <div class="profile-hero">
+        <div class="profile-avatar-section">
+          <div class="profile-avatar" id="avatarDisplay">
+            <span id="avatarInitials">U</span>
+          </div>
+          <div class="profile-hero-info">
+            <h1 id="profileNameDisplay">Welcome Back</h1>
+            <p id="profileSubtitle">Manage your shopping profile and preferences</p>
+          </div>
+        </div>
+        <div class="profile-quick-stats">
+          <div class="stat-item">
+            <span class="stat-number" id="quickOrderCount">0</span>
+            <span class="stat-label">Orders</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="quickSavedItems">3</span>
+            <span class="stat-label">Saved</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="page-grid">
+      <aside class="side-nav">
+        <div class="nav-card card">
+          <div class="nav-items">
+            <a href="#account" class="nav-item active">
+              <span class="nav-icon">👤</span>
+              <span>Account Info</span>
+            </a>
+            <a href="#preferences" class="nav-item">
+              <span class="nav-icon">⚙️</span>
+              <span>Preferences</span>
+            </a>
+            <a href="#addresses" class="nav-item">
+              <span class="nav-icon">📍</span>
+              <span>Addresses</span>
+            </a>
+            <a href="#orders" class="nav-item">
+              <span class="nav-icon">📦</span>
+              <span>Orders</span>
+            </a>
+          </div>
+        </div>
+        <div class="quick-actions card">
+          <a href="shop.html" class="action-btn primary">
+            <span>🛒</span> Shop Now
+          </a>
+          <a href="https://wa.me/628816395476" target="_blank" rel="noopener" class="action-btn secondary">
+            <span>💬</span> WhatsApp
+          </a>
+        </div>
+      </aside>
+
+      <main class="content">
+        <!-- Account Info -->
+        <section id="account" class="card">
+          <div class="card-header"><h3>Account Information</h3></div>
+          <div class="card-body">
+            <form id="accountForm" class="form-grid" novalidate>
+              <div class="form-field">
+                <label for="fullName">Full Name</label>
+                <input id="fullName" name="fullName" type="text" placeholder="e.g., Ahmad" required>
+              </div>
+              <div class="form-field">
+                <label for="phone">WhatsApp Number</label>
+                <input id="phone" name="phone" type="tel" placeholder="e.g., 0811xxxxxxx">
+              </div>
+              <div class="form-field">
+                <label for="email">Email (optional)</label>
+                <input id="email" name="email" type="email" placeholder="e.g., ahmad@mail.com">
+              </div>
+              <div class="form-field">
+                <label for="preferredVariant">Preferred Variant</label>
+                <select id="preferredVariant" name="preferredVariant">
+                  <option value="Lavender">Lavender (Sleep)</option>
+                  <option value="Orange Leaf">Orange Leaf (Freshness)</option>
+                  <option value="Turmeric">Turmeric (Spiritual)</option>
+                </select>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Account</button>
+                <a id="supportBtn" class="btn btn-secondary" href="https://wa.me/628816395476" target="_blank" rel="noopener">WhatsApp Support</a>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Preferences -->
+        <section id="preferences" class="card">
+          <div class="card-header"><h3>Shopping Preferences</h3></div>
+          <div class="card-body">
+            <form id="prefForm" class="form-grid">
+              <div class="form-field">
+                <label for="sleepGoal">Sleep Goal</label>
+                <select id="sleepGoal" name="sleepGoal">
+                  <option value="Fall asleep faster">Fall asleep faster</option>
+                  <option value="Reduce waking at night">Reduce waking at night</option>
+                  <option value="Calm evening routine">Calm evening routine</option>
+                  <option value="Deeper relaxation">Deeper relaxation</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="deliveryPreference">Delivery Preference</label>
+                <select id="deliveryPreference" name="deliveryPreference">
+                  <option value="Standard">Standard</option>
+                  <option value="Express">Express</option>
+                </select>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Preferences</button>
+                <a class="btn btn-outline" href="shop.html">Shop Now</a>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Addresses -->
+        <section id="addresses" class="card">
+          <div class="card-header"><h3>Addresses</h3></div>
+          <div class="card-body">
+            <form id="addrForm" class="form-grid">
+              <div class="form-field" style="grid-column: 1 / -1;">
+                <label for="addressLine">Address Line</label>
+                <textarea id="addressLine" name="addressLine" rows="3" placeholder="Street, City, Province, Postal Code"></textarea>
+              </div>
+              <div class="form-field">
+                <label for="city">City</label>
+                <input id="city" name="city" type="text">
+              </div>
+              <div class="form-field">
+                <label for="postal">Postal Code</label>
+                <input id="postal" name="postal" type="text">
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Address</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Orders -->
+        <section id="orders" class="card">
+          <div class="card-header"><h3>Your Orders</h3></div>
+          <div class="card-body">
+            <div class="summary-grid">
+              <div class="summary-card">
+                <h2 id="ordersCount">0</h2>
+                <span>Orders</span>
+              </div>
+              <div class="summary-card">
+                <h2 id="openOrders">0</h2>
+                <span>Open</span>
+              </div>
+              <div class="summary-card">
+                <h2 id="deliveredOrders">0</h2>
+                <span>Delivered</span>
+              </div>
+            </div>
+
+            <div class="list" id="ordersList" style="margin-top: var(--spacing-lg);"></div>
+            <div class="form-actions">
+              <a class="btn btn-outline" href="shop.html">Go to Shop</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Sapehèra Bukhur</h4>
+          <p>Eco-Heritage Aromatherapy from Madura that empowers communities and preserves traditions.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="https://wa.me/628816395476" target="_blank" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="produk.html">Sapehèra Bukhur Lavender</a></li>
+            <li><a href="produk.html">Sapehèra Bukhur Orange Leaf</a></li>
+            <li><a href="produk.html">Sapehèra Bukhur Turmeric</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="knowledge.html">Knowledge Hub</a></li>
+            <li><a href="dokumentasi.html">Documentation</a></li>
+            <li><a href="behind-science.html">Behind Science</a></li>
+            <li><a href="about-women-artisans.html">Our Artisans</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>Contact Us</h4>
+          <p>📧 sapeherabukhur@gmail.com</p>
+          <p>📱 <a href="https://wa.me/628816395476" target="_blank" style="color: inherit; text-decoration: underline;">+62 881-6395-476</a></p>
+          <p>📷 @sapehera.bukhur</p>
+          <p>📍 Madura, East Java, Indonesia</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Sapehèra Bukhur. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function(){
+      const KEY = 'bg_user_profile_v2';
+      const ORDERS_KEY = 'bg_orders_v2';
+      const get = k => JSON.parse(localStorage.getItem(k) || '{}');
+      const set = (k,v) => localStorage.setItem(k, JSON.stringify(v));
+
+      const accountForm = document.getElementById('accountForm');
+      const prefForm = document.getElementById('prefForm');
+      const addrForm = document.getElementById('addrForm');
+
+      // Load existing profile
+      const profile = get(KEY);
+      ['fullName','phone','email','preferredVariant','sleepGoal','deliveryPreference','addressLine','city','postal']
+        .forEach(id => { const el = document.getElementById(id); if (el && profile[id]) el.value = profile[id]; });
+
+      // Update hero display
+      const name = profile.fullName || 'Guest';
+      const initials = name.split(' ').map(n => n[0]).join('').toUpperCase().slice(0,2);
+      document.getElementById('avatarInitials').textContent = initials;
+      document.getElementById('profileNameDisplay').textContent = name;
+      document.getElementById('profileSubtitle').textContent = profile.phone ? `${profile.phone}` : 'Complete your profile to get started';
+
+      function savePartial(fields) {
+        const current = get(KEY);
+        const updated = { ...current, ...fields };
+        set(KEY, updated);
+        showToast('Saved');
+        updateWhatsAppLink();
+      }
+
+      function showToast(msg){
+        const d = document.createElement('div'); d.className='toast'; d.textContent=msg; document.body.appendChild(d);
+        setTimeout(()=>d.remove(), 2000);
+      }
+
+      function updateWhatsAppLink(){
+        const btn = document.getElementById('supportBtn');
+        if (!btn) return;
+        const p = get(KEY);
+        const name = p.fullName || 'customer';
+        const variant = p.preferredVariant || 'Bukhur';
+        const text = encodeURIComponent(`Halo Sapehèra Bukhur, saya ${name} ingin tanya produk ${variant}.`);
+        btn.href = `https://wa.me/628816395476?text=${text}`;
+      }
+      updateWhatsAppLink();
+
+      accountForm && accountForm.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const fields = ['fullName','phone','email','preferredVariant']
+          .reduce((acc,id)=>{ acc[id] = document.getElementById(id).value.trim(); return acc; },{});
+        savePartial(fields);
+      });
+
+      prefForm && prefForm.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const fields = ['sleepGoal','deliveryPreference']
+          .reduce((acc,id)=>{ acc[id] = document.getElementById(id).value; return acc; },{});
+        savePartial(fields);
+      });
+
+      addrForm && addrForm.addEventListener('submit', (e)=>{
+        e.preventDefault();
+        const fields = ['addressLine','city','postal']
+          .reduce((acc,id)=>{ acc[id] = document.getElementById(id).value.trim(); return acc; },{});
+        savePartial(fields);
+      });
+
+      // Orders sample list (client-side)
+      const sample = get(ORDERS_KEY);
+      if (!sample.list) {
+        sample.list = [
+          { id: 'BG-2025-0001', item: 'Lavender Pack', status: 'Delivered', date: '2025-11-02' },
+          { id: 'BG-2025-0002', item: 'Orange Leaf Pack', status: 'Processing', date: '2025-11-20' }
+        ];
+        set(ORDERS_KEY, sample);
+      }
+      const ordersList = document.getElementById('ordersList');
+      const counts = { total: 0, open: 0, delivered: 0 };
+      (sample.list||[]).forEach(o=>{
+        counts.total++;
+        if (o.status === 'Delivered') counts.delivered++; else counts.open++;
+        const item = document.createElement('div'); item.className='list-item';
+        item.innerHTML = `<div><h4>${o.item}</h4><p>#${o.id} • ${o.date}</p></div><span>${o.status}</span>`;
+        ordersList && ordersList.appendChild(item);
+      });
+      const setText = (id,val)=>{ const el = document.getElementById(id); if (el) el.textContent = val; };
+      setText('ordersCount', counts.total);
+      setText('openOrders', counts.open);
+      setText('deliveredOrders', counts.delivered);
+      setText('quickOrderCount', counts.total);
+
+      // Section navigation
+      document.querySelectorAll('.nav-item').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          document.querySelectorAll('.nav-item').forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+          const target = link.getAttribute('href');
+          document.querySelector(target).scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,480 @@
+/* ========================================
+   BEHIND THE SCIENCE STYLES
+   Sapehèra Bukhur
+   ======================================== */
+
+/* Science Hero */
+.science-hero {
+    background: linear-gradient(135deg, var(--primary-green-dark) 0%, var(--primary-green) 100%);
+    color: white;
+    padding: var(--spacing-xl) 0;
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.science-hero h1 {
+    color: white;
+    margin-bottom: var(--spacing-md);
+}
+
+.science-hero p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: var(--font-size-lg);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* SOP Section */
+.sop-section {
+    padding: var(--spacing-xl) 0;
+}
+
+.sop-section h2 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-lg);
+}
+
+.sop-steps {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.sop-step {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md);
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-normal);
+}
+
+.sop-step:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateX(8px);
+}
+
+.sop-step-number {
+    width: 80px;
+    height: 80px;
+    background: var(--primary-green);
+    color: white;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.sop-step-content h3 {
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-sm);
+}
+
+.sop-step-content p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--spacing-sm);
+}
+
+.sop-substeps {
+    list-style: none;
+    margin-top: var(--spacing-sm);
+}
+
+.sop-substeps li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--text-secondary);
+}
+
+.sop-substeps li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--primary-green);
+    font-weight: 700;
+}
+
+/* QC Section */
+.qc-section {
+    background: var(--bg-green-subtle);
+    padding: var(--spacing-xl) 0;
+}
+
+.qc-section h2 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-lg);
+}
+
+.qc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.qc-card {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: all var(--transition-normal);
+}
+
+.qc-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.qc-icon {
+    width: 70px;
+    height: 70px;
+    background: var(--primary-green-lighter);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-sm);
+    font-size: 2rem;
+    color: var(--primary-green);
+}
+
+.qc-card h4 {
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-sm);
+}
+
+.qc-card p {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+/* Research Section */
+.research-section {
+    padding: var(--spacing-xl) 0;
+}
+
+.research-section h2 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-lg);
+}
+
+.research-intro {
+    max-width: 900px;
+    margin: 0 auto var(--spacing-xl);
+    text-align: center;
+    font-size: var(--font-size-lg);
+    color: var(--text-secondary);
+}
+
+.research-papers {
+    display: grid;
+    gap: var(--spacing-md);
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.paper-card {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: grid;
+    grid-template-columns: 60px 1fr auto;
+    gap: var(--spacing-md);
+    align-items: center;
+    transition: all var(--transition-normal);
+}
+
+.paper-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.paper-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--primary-green-lighter);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.75rem;
+    color: var(--primary-green);
+}
+
+.paper-info h4 {
+    color: var(--primary-green);
+    margin-bottom: 0.5rem;
+}
+
+.paper-meta {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+}
+
+.paper-tag {
+    background: var(--primary-green-lighter);
+    color: var(--primary-green-dark);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+}
+
+.paper-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.paper-actions .btn {
+    white-space: nowrap;
+}
+
+/* Ingredients Science */
+.ingredients-science {
+    background: var(--bg-light);
+    padding: var(--spacing-xl) 0;
+}
+
+.ingredients-science h2 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-lg);
+}
+
+.ingredients-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-lg);
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.ingredient-card {
+    background: white;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.ingredient-header {
+    background: var(--primary-green);
+    color: white;
+    padding: var(--spacing-md);
+    text-align: center;
+}
+
+.ingredient-header h3 {
+    color: white;
+    margin: 0;
+}
+
+.ingredient-body {
+    padding: var(--spacing-md);
+}
+
+.ingredient-properties {
+    list-style: none;
+}
+
+.ingredient-properties li {
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    background: var(--bg-green-subtle);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.ingredient-properties li::before {
+    content: '🔬';
+    font-size: 1.25rem;
+}
+
+.compound-name {
+    font-weight: 600;
+    color: var(--primary-green);
+}
+
+/* Safety Standards */
+.safety-standards {
+    padding: var(--spacing-xl) 0;
+}
+
+.safety-standards h2 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-lg);
+}
+
+.standards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-md);
+}
+
+.standard-card {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    border: 2px solid var(--primary-green-lighter);
+}
+
+.standard-badge {
+    width: 80px;
+    height: 80px;
+    background: var(--primary-green);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--spacing-sm);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.standard-card h4 {
+    color: var(--primary-green);
+    margin-bottom: 0.5rem;
+    font-size: var(--font-size-base);
+}
+
+.standard-card p {
+    color: var(--text-secondary);
+    font-size: var(--font-size-sm);
+}
+
+/* Testing Process */
+.testing-process {
+    background: var(--bg-green-subtle);
+    padding: var(--spacing-xl) 0;
+}
+
+.testing-process h2 {
+    text-align: center;
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-lg);
+}
+
+.testing-diagram {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+}
+
+.testing-stage {
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    position: relative;
+}
+
+.testing-stage::after {
+    content: '→';
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    color: var(--primary-green);
+}
+
+.testing-stage:last-child::after {
+    display: none;
+}
+
+.testing-stage h4 {
+    color: var(--primary-green);
+    margin-bottom: var(--spacing-sm);
+}
+
+.testing-stage ul {
+    list-style: none;
+    text-align: left;
+    font-size: var(--font-size-sm);
+}
+
+.testing-stage ul li {
+    padding: 0.25rem 0;
+    color: var(--text-secondary);
+}
+
+.testing-stage ul li::before {
+    content: '✓ ';
+    color: var(--primary-green);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .qc-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .ingredients-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .standards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .testing-diagram {
+        grid-template-columns: 1fr;
+    }
+    
+    .testing-stage::after {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .sop-step {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .sop-step-number {
+        margin: 0 auto var(--spacing-sm);
+    }
+    
+    .paper-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .paper-icon {
+        margin: 0 auto;
+    }
+    
+    .paper-actions {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+    .qc-grid,
+    .standards-grid {
+        grid-template-columns: 1fr;
+    }
+}
